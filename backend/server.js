@@ -35,6 +35,7 @@ const frontendDir = path.resolve(__dirname, '..', 'frontend', 'public');
 
 // Initialize app
 const app = express();
+app.set('trust proxy', 1);
 
 // Connect to database
 connectDB();
