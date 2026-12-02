@@ -1,0 +1,7 @@
+MEDCARE CATALOGUE UPDATE
+
+The seed catalogue contains 100 demo products (the original 50 plus 50 additional entries) across 15 categories.
+
+IMPORTANT: Product prices, stock and expiry dates for newly inserted products are sample/demo values, not live retail quotations or verified inventory. New product images are locally generated illustrative packshots, not photographs of actual manufacturer packaging. Do not use them to identify or dispense a real medicine. Confirm active ingredient, strength, dosage form, prescription status, batch and expiry with a licensed pharmacist and current product packaging. Prescription-only products are flagged in the catalogue as demo metadata.
+
+To add the catalogue in MongoDB, run `npm run seed` from this folder. The script inserts missing medicine records and preserves existing medicines, prices, stock, users and orders. Back up your database first.

@@ -1,0 +1,101 @@
+﻿name,category,price_demo_inr,manufacturer,prescription_required_demo,description
+Paracetamol 500mg,Pain Relief,25,Generic Pharma,False,Analgesic / antipyretic
+Dolo 650 Tablet,Pain Relief,34,Micro Labs,False,Paracetamol 650 mg
+Crocin Advance 500,Pain Relief,23,Haleon,False,Paracetamol 500 mg
+Calpol 650 Tablet,Pain Relief,31,GSK,False,Paracetamol 650 mg
+Ibuprofen 400mg,Pain Relief,38,Generic Pharma,False,Ibuprofen 400 mg
+Diclofenac 50mg,Pain Relief,42,Generic Pharma,True,Diclofenac sodium 50 mg
+Naproxen 250mg,Pain Relief,48,Generic Pharma,True,Naproxen 250 mg
+Aspirin 75mg,Cardiac Care,22,Generic Pharma,True,Acetylsalicylic acid 75 mg
+Cetirizine 10mg,Cold & Cough,18,Generic Pharma,False,Cetirizine 10 mg
+Cetzine Tablet,Cold & Cough,26,GSK,False,Cetirizine 10 mg
+Levocetirizine 5mg,Cold & Cough,24,Generic Pharma,True,Levocetirizine 5 mg
+Fexofenadine 120mg,Cold & Cough,76,Generic Pharma,True,Fexofenadine 120 mg
+Loratadine 10mg,Cold & Cough,32,Generic Pharma,False,Loratadine 10 mg
+Ambroxol Cough Syrup,Cold & Cough,92,Generic Pharma,False,Ambroxol formulation
+ORS Powder Sachet,First Aid,21,Generic Pharma,False,Oral rehydration salts
+Vitamin C 500mg,Vitamins & Supplements,65,Generic Pharma,False,Ascorbic acid 500 mg
+Vitamin D3 600IU,Vitamins & Supplements,145,Generic Pharma,False,Cholecalciferol 600 IU
+Vitamin B-Complex,Vitamins & Supplements,88,Generic Pharma,False,Vitamin B complex
+Multivitamin Tablets,Vitamins & Supplements,160,Generic Pharma,False,Multivitamin supplement
+Calcium + Vitamin D3,Vitamins & Supplements,135,Generic Pharma,False,Calcium and vitamin D3
+Ferrous Ascorbate + Folic Acid,Vitamins & Supplements,110,Generic Pharma,True,Iron and folic acid
+Zinc 20mg,Vitamins & Supplements,52,Generic Pharma,False,Zinc 20 mg
+Becosules Capsule,Vitamins & Supplements,48,Pfizer,False,Vitamin B-complex + C
+Metformin 500mg,Diabetes Care,28,Generic Pharma,True,Metformin 500 mg
+Glycomet 500 Tablet,Diabetes Care,20,USV,True,Metformin 500 mg
+Glimepiride 1mg,Diabetes Care,38,Generic Pharma,True,Glimepiride 1 mg
+Glucometer Test Strips,Diabetes Care,420,Healthcare Supplies,False,Blood glucose test strips
+Insulin Glargine Pen,Diabetes Care,850,Biocon,True,Insulin glargine pen
+Pantoprazole 40mg,Digestive Health,55,Generic Pharma,True,Pantoprazole 40 mg
+Pan 40 Tablet,Digestive Health,127,Alkem,True,Pantoprazole 40 mg
+Omeprazole 20mg,Digestive Health,34,Generic Pharma,True,Omeprazole 20 mg
+Antacid Suspension,Digestive Health,95,Generic Pharma,False,Antacid oral suspension
+Loperamide 2mg,Digestive Health,22,Generic Pharma,True,Loperamide 2 mg
+Lactulose Solution,Digestive Health,145,Generic Pharma,True,Lactulose solution
+Clotrimazole 1% Cream,Skin Care,62,Generic Pharma,False,Clotrimazole topical cream
+Calamine Lotion,Skin Care,78,Generic Pharma,False,Calamine lotion
+Moisturizing Lotion,Skin Care,185,Generic Pharma,False,Skin moisturizer
+Aloe Vera Gel,Skin Care,120,Generic Pharma,False,Aloe vera topical gel
+Sunscreen SPF 50,Skin Care,299,Healthcare Supplies,False,Broad spectrum sunscreen
+Antiseptic Liquid,First Aid,85,Generic Pharma,False,Antiseptic solution
+Povidone Iodine 5%,First Aid,98,Generic Pharma,False,Povidone iodine solution
+Adhesive Bandages,First Aid,45,Healthcare Supplies,False,Adhesive wound dressings
+Sterile Gauze Pads,First Aid,65,Healthcare Supplies,False,Sterile gauze dressing
+Medical Adhesive Tape,First Aid,35,Healthcare Supplies,False,Medical paper tape
+Toothpaste Fluoride,Personal Care,95,Healthcare Supplies,False,Fluoride dental care
+Chlorhexidine Mouthwash,Personal Care,130,Generic Pharma,False,Chlorhexidine mouthwash
+Hand Sanitizer 500ml,Personal Care,160,Healthcare Supplies,False,Alcohol-based hand sanitizer
+Digital Thermometer,Personal Care,175,Healthcare Supplies,False,Digital clinical thermometer
+Amlodipine 5mg,Cardiac Care,32,Generic Pharma,True,Amlodipine 5 mg
+Atorvastatin 10mg,Cardiac Care,54,Generic Pharma,True,Atorvastatin 10 mg
+Telmisartan 40mg,Cardiac Care,42,Generic medicine,True,Telmisartan 40 mg tablet. Prescription medicine; use only as prescribed.
+Losartan 50mg,Cardiac Care,38,Generic medicine,True,Losartan potassium 50 mg tablet. Prescription medicine.
+Metoprolol 25mg,Cardiac Care,26,Generic medicine,True,Metoprolol tartrate 25 mg tablet. Prescription medicine.
+Rosuvastatin 10mg,Cardiac Care,58,Generic medicine,True,Rosuvastatin 10 mg tablet. Prescription medicine.
+Clopidogrel 75mg,Cardiac Care,44,Generic medicine,True,Clopidogrel 75 mg tablet. Prescription medicine.
+Atenolol 50mg,Cardiac Care,29,Generic medicine,True,Atenolol 50 mg tablet. Prescription medicine.
+Glimepiride 2mg,Diabetes Care,42,Generic medicine,True,Glimepiride 2 mg tablet. Prescription medicine.
+Sitagliptin 100mg,Diabetes Care,115,Generic medicine,True,Sitagliptin 100 mg tablet. Prescription medicine.
+Teneligliptin 20mg,Diabetes Care,68,Generic medicine,True,Teneligliptin 20 mg tablet. Prescription medicine.
+Vildagliptin 50mg,Diabetes Care,72,Generic medicine,True,Vildagliptin 50 mg tablet. Prescription medicine.
+Levothyroxine 50mcg,Thyroid Care,22,Generic medicine,True,Levothyroxine 50 mcg tablet. Prescription medicine.
+Levothyroxine 100mcg,Thyroid Care,32,Generic medicine,True,Levothyroxine 100 mcg tablet. Prescription medicine.
+Montelukast 10mg,Respiratory & Allergy,48,Generic medicine,True,Montelukast 10 mg tablet. Prescription medicine.
+Salbutamol Inhaler 100mcg,Respiratory & Allergy,165,Generic medicine,True,"Salbutamol metered-dose inhaler, 100 mcg per actuation. Prescription status may vary; demo listing requires prescription."
+Budesonide Inhaler 200mcg,Respiratory & Allergy,210,Generic medicine,True,"Budesonide inhaler, 200 mcg per actuation. Prescription medicine."
+Guaifenesin Syrup,Respiratory & Allergy,88,Generic medicine,False,Guaifenesin cough expectorant syrup. Check label and pharmacist advice.
+Dextromethorphan Syrup,Respiratory & Allergy,92,Generic medicine,True,Dextromethorphan cough syrup. Use only as directed on label or by clinician.
+Amoxicillin 500mg,Antibiotics,76,Generic medicine,True,Amoxicillin 500 mg capsule. Antibiotic; prescription required. Complete only the prescribed course.
+Azithromycin 500mg,Antibiotics,96,Generic medicine,True,Azithromycin 500 mg tablet. Antibiotic; prescription required.
+Cefixime 200mg,Antibiotics,112,Generic medicine,True,Cefixime 200 mg tablet. Antibiotic; prescription required.
+Ciprofloxacin 500mg,Antibiotics,54,Generic medicine,True,Ciprofloxacin 500 mg tablet. Antibiotic; prescription required.
+Doxycycline 100mg,Antibiotics,45,Generic medicine,True,Doxycycline 100 mg capsule. Antibiotic; prescription required.
+Metronidazole 400mg,Antibiotics,28,Generic medicine,True,Metronidazole 400 mg tablet. Prescription medicine.
+Mupirocin 2% Ointment,Skin Care,88,Generic medicine,True,Mupirocin 2% topical ointment. Prescription medicine; external use only.
+Hydrocortisone 1% Cream,Skin Care,72,Generic medicine,True,Hydrocortisone 1% topical cream. Use only as advised; external use only.
+Benzoyl Peroxide 2.5% Gel,Skin Care,115,Generic medicine,False,Benzoyl peroxide 2.5% topical gel. External use only; follow product directions.
+Ketoconazole 2% Cream,Skin Care,68,Generic medicine,True,Ketoconazole 2% topical cream. External use only.
+Permethrin 5% Cream,Skin Care,92,Generic medicine,True,Permethrin 5% topical cream. Use exactly as directed by a clinician.
+Ofloxacin Eye Drops,Eye & Ear Care,48,Generic medicine,True,Ofloxacin ophthalmic drops. Prescription medicine; do not use without medical advice.
+Carboxymethylcellulose Eye Drops,Eye & Ear Care,95,Generic medicine,False,Carboxymethylcellulose lubricating eye drops. Check product label and pharmacist advice.
+Ciprofloxacin Ear Drops,Eye & Ear Care,62,Generic medicine,True,Ciprofloxacin otic drops. Prescription medicine.
+Iron Folic Acid Tablets,Vitamins & Supplements,98,Generic medicine,False,Iron and folic acid supplement. Use according to clinician or label guidance.
+Vitamin B12 1500mcg,Vitamins & Supplements,125,Generic medicine,False,Methylcobalamin 1500 mcg supplement. Check label for exact formulation.
+Magnesium 250mg,Vitamins & Supplements,145,Generic medicine,False,Magnesium 250 mg supplement. Confirm formulation and suitability with a pharmacist.
+Vitamin K2 + D3,Vitamins & Supplements,185,Generic medicine,False,Vitamin K2 and D3 supplement. Check exact strength on pack.
+Folic Acid 5mg,Vitamins & Supplements,24,Generic medicine,True,Folic acid 5 mg tablet. Use as advised by a healthcare professional.
+Ondansetron 4mg,Digestive Health,32,Generic medicine,True,Ondansetron 4 mg tablet. Prescription medicine.
+Domperidone 10mg,Digestive Health,28,Generic medicine,True,Domperidone 10 mg tablet. Prescription medicine.
+Rabeprazole 20mg,Digestive Health,58,Generic medicine,True,Rabeprazole 20 mg tablet. Prescription medicine.
+Dicyclomine 10mg,Digestive Health,35,Generic medicine,True,Dicyclomine 10 mg tablet. Prescription medicine.
+Sucralfate Suspension,Digestive Health,108,Generic medicine,True,Sucralfate oral suspension. Prescription medicine.
+ORS Ready-to-Drink Solution,First Aid,35,Healthcare supplies,False,Oral rehydration solution. Follow pack instructions; not a substitute for medical assessment when severely unwell.
+Chlorhexidine 0.2% Mouthwash,Personal Care,145,Generic medicine,True,Chlorhexidine 0.2% mouthwash. Use for the duration advised by a dental professional.
+Saline Nasal Spray,Respiratory & Allergy,85,Healthcare supplies,False,Sterile saline nasal spray for nasal moisturising. Follow label directions.
+Calcium 500mg Tablets,Bone & Joint Care,105,Generic medicine,False,Calcium 500 mg supplement. Check elemental calcium amount on the pack.
+Alendronate 70mg,Bone & Joint Care,88,Generic medicine,True,Alendronate 70 mg tablet. Prescription medicine; specific administration instructions apply.
+Diclofenac Gel 1%,Pain Relief,78,Generic medicine,True,Diclofenac 1% topical gel. External use only; follow label and pharmacist advice.
+Methyl Salicylate Pain Balm,Pain Relief,65,Healthcare supplies,False,Topical pain-relief balm. External use only; avoid eyes and broken skin.
+Tranexamic Acid 500mg,Women's Health,95,Generic medicine,True,Tranexamic acid 500 mg tablet. Prescription medicine; use only after medical evaluation.
+Clotrimazole Vaginal Tablet,Women's Health,78,Generic medicine,True,Clotrimazole vaginal tablet. Use only as advised by a qualified healthcare professional.

@@ -1,0 +1,13 @@
+const express = require('express');
+const rateLimit = require('express-rate-limit');
+const router = express.Router();
+const controller = require('../controllers/paymentSettingsController');
+const { isAdminAuthenticated } = require('../middleware/adminAuth');
+const { verifyPaymentSettingsPassword, requirePaymentSettingsAccess } = require('../middleware/paymentSettingsAuth');
+const { uploadSingle, handleUploadErrors } = require('../middleware/upload');
+const paymentSettingsPasswordLimiter = rateLimit({ windowMs: 15 * 60 * 1000, max: 5, standardHeaders: true, legacyHeaders: false, message: { success: false, message: 'Too many incorrect Payment Settings password attempts. Try again in 15 minutes.' } });
+router.get('/settings', controller.getPublicSettings);
+router.post('/admin/verify-access', isAdminAuthenticated, paymentSettingsPasswordLimiter, verifyPaymentSettingsPassword);
+router.get('/admin/settings', isAdminAuthenticated, requirePaymentSettingsAccess, controller.getAdminSettings);
+router.put('/admin/settings', isAdminAuthenticated, requirePaymentSettingsAccess, uploadSingle, handleUploadErrors, controller.updateSettings);
+module.exports = router;

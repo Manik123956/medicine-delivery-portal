@@ -1,0 +1,10 @@
+/* Dashboard components */
+.admin-main>.page-title{margin-bottom:8px}.admin-main .panel{margin-bottom:20px}.stats-grid .stat-card{position:relative;overflow:hidden}.stats-grid .stat-card:after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;right:-45px;top:-45px;background:radial-gradient(circle,rgba(199,127,145,.15),transparent 70%);pointer-events:none}.admin-nav button{transition:background .25s,transform .25s}.admin-nav button:hover{transform:translateX(3px)}.table-wrap{border-radius:14px}.table-wrap table{background:rgba(255,255,255,.5)}.form-row{margin-bottom:12px}
+
+
+/* Admin sign-in password visibility control */
+.admin-password-field{position:relative;display:flex;align-items:center;width:100%}
+.admin-password-field input{width:100%;padding-right:52px!important}
+.admin-password-toggle{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:38px;height:38px;display:grid;place-items:center;border:0;border-radius:9px;background:transparent;color:#8b6677;cursor:pointer;font-size:1.05rem;transition:background .2s,color .2s}
+.admin-password-toggle:hover,.admin-password-toggle:focus-visible{background:#f8eaf0;color:#a83250;outline:none}
+.admin-password-toggle:focus-visible{box-shadow:0 0 0 3px rgba(168,50,80,.18)}
